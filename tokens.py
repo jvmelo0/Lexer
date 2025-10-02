@@ -1,0 +1,91 @@
+PALAVRA_RESERVADA = {
+    "int": 101, 
+    "float": 102, 
+    "return": 103, 
+    "if": 104, 
+    "else": 105, 
+    "while": 106, 
+    "for": 107, 
+    "void": 108, 
+    "double": 109, 
+    "char": 110, 
+    "include": 111, 
+    "using": 112, 
+    "namespace": 113, 
+    "std": 114, 
+    "cout": 115, 
+    "cin": 116, 
+    "and": 117, 
+    "struct": 118, 
+    "break": 119, 
+    "case": 120, 
+    "catch": 121, 
+    "const": 122, 
+    "continue": 123, 
+    "true": 124,
+    "false": 125, 
+    "delete": 126, 
+    "do": 127, 
+    "private": 128, 
+    "public": 129, 
+    "try": 130, 
+    "or": 131, 
+    "new": 132, 
+    "goto": 133, 
+    "enum": 134, 
+    "export": 135, 
+    "inline": 136, 
+    "not": 137, 
+    "static": 138, 
+    "sizeof": 139,
+    "bool": 140,
+    "class": 141,
+    "default": 142,
+    "extern": 143,
+    "long": 144,
+    "protected": 145,
+    "short": 146,
+    "static": 147,
+    "switch": 148,
+    "this": 149,
+    "throw": 150,
+    "typedef": 151,
+    "typeid": 152,
+    "typename": 153,
+    "union": 154
+}
+
+IDENTIFICADOR = 201
+
+DELIMITADOR = {
+    '(': 301, 
+    ')': 302, 
+    '{': 303, 
+    '}': 304, 
+    ';': 305, 
+    ',': 306, 
+    '[': 307, 
+    ']': 308
+}
+
+OPERADOR = {
+    '+': 401,
+    '-': 402,
+    '*': 403,
+    '/': 404,
+    '=': 405,
+    '==': 406,
+    '!=': 407,
+    '<': 408,
+    '>': 409,
+    '<=': 410,
+    '>=': 411,
+    '++': 412,
+    '--': 413,
+    '&&': 414,
+    '||': 415
+}
+
+NUMERO = 501
+
+STRING = 601
